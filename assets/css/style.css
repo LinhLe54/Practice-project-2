@@ -47,6 +47,13 @@ h1 {
   line-height: 1.77;
 }
 
+h3 {
+  color: #0d1111ff;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
 /* ======================================header=================================================================== */
 header {
   position: sticky;
@@ -119,11 +126,20 @@ header {
   font-weight: 600;
   line-height: 1.5;
   box-shadow: none;
+  cursor: pointer;
 }
 
 .header .action .btn.btn_sign_up:hover {
   background-color: #1ebfc1ff;
   color: #fff;
+}
+
+.platform {
+  width: 198px;
+  height: 21px;
+  color: #767e7eff;
+  font-size: 1.4rem;
+  line-height: 1.5;
 }
 
 /* ======================================hero=================================================================== */
@@ -135,14 +151,6 @@ header {
 .body .left_shape {
   width: 50.8%;
   margin-top: 143px;
-}
-
-.left_shape .platform {
-  width: 198px;
-  height: 21px;
-  color: #767e7eff;
-  font-size: 1.4rem;
-  line-height: 1.5;
 }
 
 .left_shape .title {
@@ -171,6 +179,7 @@ header {
   font-weight: 600;
   line-height: 1.5;
   padding: 20px 41px;
+  cursor: pointer;
 }
 
 .left_shape .btn_get_started:hover {
@@ -180,10 +189,13 @@ header {
 
 .get_started .play {
   width: 62px;
-  height: 62px;
   border-radius: 50%;
   background: #ffffffff;
   border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .get_started .play:hover {
@@ -363,4 +375,66 @@ header {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+}
+
+/* ======================================feature=================================================================== */
+.feature {
+  margin-top: 209px;
+}
+
+/* ======================top_block============================== */
+.feature .platform {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.feature .title {
+  margin-top: 18px;
+  width: 577px;
+  font-size: 4.2rem;
+  line-height: 1.33;
+}
+
+.feature .desc {
+  margin-top: 18px;
+  width: 590px;
+  color: #767e7eff;
+  font-size: 2rem;
+  line-height: 1.5;
+}
+
+/* ======================bottom_block============================== */
+.feature .section {
+  display: flex;
+  flex-shrink: 0;
+  gap: 200px;
+  margin-top: 80px;
+}
+
+.section .mission {
+  margin-top: 26px;
+}
+
+.section p.lc {
+  width: 173px;
+  color: #9da6a5ff;
+  font-size: 1.7rem;
+  font-weight: 400;
+  line-height: 1.69;
+}
+
+.section p.dis {
+  width: 225px;
+  color: #9da6a5ff;
+  font-size: 1.7rem;
+  font-weight: 400;
+  line-height: 1.69;
+}
+
+.section p.task {
+  width: 224px;
+  color: #9da6a5ff;
+  font-size: 1.7rem;
+  font-weight: 400;
+  line-height: 1.69;
 }
