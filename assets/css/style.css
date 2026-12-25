@@ -440,7 +440,7 @@ header {
 }
 
 /* ======================================courses=================================================================== */
-.courses {
+.courses .body {
   margin-top: 130px;
 }
 
@@ -538,7 +538,7 @@ header {
 .item .desc {
   margin-top: 6px;
   color: #9da6a5ff;
-  font-size: 1.4rem;
+  font-size: 1.27rem;
   line-height: 1.5;
 }
 
@@ -594,4 +594,150 @@ header {
   font-size: 1.8rem;
   font-weight: 400;
   line-height: 1.5;
+}
+
+/* ======================================courses=================================================================== */
+.testimonial .body {
+  margin-top: 264px;
+  display: flex;
+  width: 100%;
+}
+
+/* ======================left============================== */
+.body .quote {
+  width: 36.8%;
+}
+
+.quote .icon_text {
+  display: flex;
+  margin-top: 37px;
+}
+
+.quote span.text {
+  display: inline-block;
+  margin-top: 27px;
+  width: 425px;
+  color: #5d6564ff;
+  font-size: 3.2rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.quote .author {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+}
+
+.quote .author::before {
+  margin-right: 5px;
+  background: #070707ff;
+  width: 8px;
+  height: 2px;
+  content: "";
+  display: inline-block;
+}
+
+.quote .name_author {
+  color: #070707ff;
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.quote .position_author {
+  color: #767e7eff;
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-left: 5px;
+}
+
+.quote .move {
+  margin-top: 52px;
+  display: flex;
+  gap: 30px;
+}
+
+.move button.left_button:hover,
+.move button.right_button:hover {
+  background: #fff;
+  border: 1px solid #2ac9bfff;
+  color: #2ac9bfff;
+}
+
+.move button.right_button,
+.move button.left_button {
+  background: #2ac9bfff;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: #2ac9bfff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+/* ======================right============================== */
+.body .img {
+  width: 63.2%;
+  height: 481px;
+  position: relative;
+  margin-left: 66px;
+}
+
+.img img {
+  position: absolute;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.img .img78 {
+  width: 78px;
+  height: 78px;
+}
+
+.img .img92 {
+  width: 92px;
+  height: 92px;
+}
+
+.img .img235 {
+  width: 235px;
+  height: 235px;
+}
+
+.img .img110 {
+  width: 110px;
+  height: 110px;
+}
+
+.img .img_text_1 {
+  top: calc(258 / 481 * 100%);
+}
+
+.img .img92 {
+  left: calc(144 / 679 * 100%);
+}
+
+.img .img_text_3 {
+  left: calc(258 / 679 * 100%);
+  bottom: 0;
+}
+
+.img .img235 {
+  top: calc(107 / 481 * 100%);
+  left: calc(273 / 679 * 100%);
+}
+
+.img .img_text_5 {
+  top: calc(374 / 481 * 100%);
+  left: calc(569 / 679 * 100%);
+}
+
+.img .img110 {
+  right: 0;
+  left: calc(569 / 679 * 100%);
 }
